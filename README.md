@@ -1,5 +1,4 @@
-# python-data-automation
-Python Web Scraping and Excel Automa# Python Data Automation Project
+# Python Data Automation Project
 
 ## Overview
 A Python project for web scraping,
@@ -41,4 +40,4 @@ python data_analyzer.py
 - Professional Excel Report (XLSX)
 
 ## Author
-Python Automation Developertion
+Python Automation Developer
