@@ -41,3 +41,17 @@ python data_analyzer.py
 
 ## Author
 Python Automation Developer
+
+## Project Results
+
+The project successfully:
+
+- Scraped 60 books
+- Filtered 24 books
+- Calculated average price
+- Generated Excel reports
+
+## Sample Output
+
+See the generated Excel report
+in the output folder.
